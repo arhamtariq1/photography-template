@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 28, 25, 23;
+  --background-start-rgb: 250, 249, 247;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@layer base {
+  /* Light luxury photography — warm cream, gold accent, ink text */
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 24 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 10%;
+    --primary: 38 42% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 15% 94%;
+    --secondary-foreground: 24 10% 15%;
+    --muted: 40 12% 93%;
+    --muted-foreground: 24 6% 42%;
+    --accent: 40 25% 94%;
+    --accent-foreground: 24 10% 12%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 12% 88%;
+    --input: 40 12% 88%;
+    --ring: 38 42% 48%;
+    --chart-1: 38 42% 48%;
+    --chart-2: 40 30% 70%;
+    --chart-3: 197 37% 45%;
+    --chart-4: 43 55% 55%;
+    --chart-5: 27 60% 55%;
+    --radius: 0.75rem;
+    --lux-bg: #faf9f7;
+    --lux-surface: #ffffff;
+    --lux-surface-elevated: #ffffff;
+    --lux-accent: #b8953c;
+    --lux-accent-hover: #c9a84e;
+    --lux-text: #1c1917;
+    --lux-text-muted: #78716c;
+    --lux-border: rgba(28, 25, 23, 0.08);
+    --lux-shadow: 0 4px 24px -4px rgba(28, 25, 23, 0.08),
+      0 12px 48px -12px rgba(28, 25, 23, 0.06);
+  }
+
+  .dark {
+    --background: 40 20% 98%;
+    --foreground: 24 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 10%;
+    --primary: 38 42% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 15% 94%;
+    --secondary-foreground: 24 10% 15%;
+    --muted: 40 12% 93%;
+    --muted-foreground: 24 6% 42%;
+    --accent: 40 25% 94%;
+    --accent-foreground: 24 10% 12%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 12% 88%;
+    --input: 40 12% 88%;
+    --ring: 38 42% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  ::selection {
+    background-color: rgba(184, 149, 60, 0.28);
+    color: #1c1917;
+  }
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll var(--duration, 45s) linear infinite;
+}
+
+.marquee-group:hover .marquee-track {
+  animation-play-state: paused;
+}
